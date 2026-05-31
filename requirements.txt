@@ -1,0 +1,6 @@
+numpy
+pandas
+tifffile
+imagecodecs
+scikit-image
+matplotlib

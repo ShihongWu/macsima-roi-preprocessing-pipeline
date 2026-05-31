@@ -1,0 +1,40 @@
+# macOS and editor files
+.DS_Store
+._*
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local generated data and large microscopy files
+processed/
+cellsam_results/
+lightweight_quantification/
+quantification/
+qc_previews/
+*.ome.tif
+*.ome.tiff
+*.tif
+*.tiff
+*.btf
+
+# Generated manifests/results from image runs
+*_channel_manifest.csv
+*_registration_qc.csv
+*_cellsam_input_manifest.json
+*_quantification_summary.json
+*_run_summary.json
+*_mean_intensity.csv
+*_sum_intensity.csv
+*_arcsinh_mean_intensity.csv
+*_morphology.csv
+*_quantified_channels.csv
+cell_table_*.csv
+cohort_quantification_summary.csv
